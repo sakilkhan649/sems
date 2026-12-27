@@ -119,6 +119,7 @@ npm run dev
 ---
 
 ## 👨‍💻 Developer Team
+- **Md:Sakil Hossion (মোঃ সাকিল হোসাইন)** — Co-Founder & Developer • `01521713748`
+- *Northern University Bangladesh*
 - **Abdullah Al Noman (আবদুল্লাহ আল নোমান)** — Co-Founder & Developer • `01853648887`
-- **Al Nahiyan Nabil (আল নাহিয়ান নাবিল)** — Co-Founder & Developer • `01911815339`
 - *Bhawal Badre Alam Govt. College, Gazipur*

@@ -10,16 +10,20 @@ export function TeamSection() {
 
   const team = [
     {
-      nameEn: "Abdullah Al Noman",
-      nameBn: "আবদুল্লাহ আল নোমান",
-      phone: "01853648887",
-      initials: "AN",
+      nameEn: "Md: Sakil Hossion",
+      nameBn: "মোঃ সাকিল হোসাইন",
+      collegeEn: "Northern University Bangladesh",
+      collegeBn: "নর্দার্ন ইউনিভার্সিটি বাংলাদেশ",
+      phone: "01521713748",
+      initials: "SH",
     },
     {
-      nameEn: "Al Nahiyan Nabil",
-      nameBn: "আল নাহিয়ান নাবিল",
-      phone: "01911815339",
-      initials: "NN",
+      nameEn: "Abdullah Al Noman",
+      nameBn: "আবদুল্লাহ আল নোমান",
+      collegeEn: "Bhawal Badre Alam Govt. College, Gazipur",
+      collegeBn: "ভাওয়াল বদরে আলম সরকারি কলেজ, গাজীপুর",
+      phone: "01853648887",
+      initials: "AN",
     },
   ];
 
@@ -54,7 +58,9 @@ export function TeamSection() {
                 <p className="text-xs font-semibold text-brand-700">
                   {t.cofounderRole}
                 </p>
-                <p className="mt-1 text-xs text-slate-500">{t.teamCollege}</p>
+                <p className="mt-1 text-xs text-slate-500">
+                  {pickText(lang, member.collegeEn, member.collegeBn)}
+                </p>
                 <a
                   href={`tel:${member.phone}`}
                   className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 transition hover:bg-brand-50 hover:text-brand-800"

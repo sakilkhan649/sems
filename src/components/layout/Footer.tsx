@@ -45,7 +45,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-emerald-400" />
-                <span>01853648887 / 01911815339</span>
+                <span>01521713748 / 01853648887</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-emerald-400" />
@@ -82,8 +82,8 @@ export function Footer() {
           </p>
           <p>
             {lang === "bn"
-              ? "ডেভেলপড বাই: আবদুল্লাহ আল নোমান ও আল নাহিয়ান নাবিল"
-              : "Developed by Abdullah Al Noman & Al Nahiyan Nabil"}
+              ? "ডেভেলপড বাই: মোঃ সাকিল হোসাইন ও আবদুল্লাহ আল নোমান"
+              : "Developed by Md: Sakil Hossion & Abdullah Al Noman"}
           </p>
         </div>
       </div>

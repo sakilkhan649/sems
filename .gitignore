@@ -17,8 +17,6 @@ next-env.d.ts
 *.sqlite3
 
 # Environment
-.env
-.env.local
 .env*.local
 
 # Vercel
@@ -31,4 +29,4 @@ next-env.d.ts
 Thumbs.db
 
 .vercel
-.env*
+config.bat

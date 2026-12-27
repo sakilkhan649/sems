@@ -21,6 +21,8 @@ from backend.routes import (
 )
 from backend.seed import seed_database
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("sems")
 
 
